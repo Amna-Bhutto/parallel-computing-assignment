@@ -1,0 +1,6 @@
+RESULT CARD
+Student: Ali Raza
+Roll No: 24SP-001-CS
+Course: Parallel and Distributed Computing
+Marks: 85 / 100
+Grade: A
