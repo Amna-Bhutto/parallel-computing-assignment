@@ -1,5 +1,5 @@
 # =========================================================
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # File: gather.py (Chapter 04 - MPI)
 #
 # Original: every process calculated (rank + 1) squared and

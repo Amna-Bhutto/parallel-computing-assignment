@@ -1,5 +1,5 @@
 # =========================================================
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # File: spawning_processes_namespace.py (Chapter 03 - Multiprocessing)
 #
 # Original: 6 processes ran myFunc() from myFunc.py, but each

@@ -1,5 +1,5 @@
 # =========================================================
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # File: run_background_processes.py (Chapter 03 - Multiprocessing)
 #
 # Original: a background process ran with daemon = True and a

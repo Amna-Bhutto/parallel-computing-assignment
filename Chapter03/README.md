@@ -1,8 +1,8 @@
-# Parallel Computing Assignment - Chapter 03 (Multiprocessing)
+# Parallel and Distributed Computing Assignment - Chapter 03 (Multiprocessing)
 
 ## Student Details
 
-- **Course:** Parallel Computing
+- **Course:** Parallel and Distributed Computing
 - **Name:** Amna Maryam Bhutto
 - **Roll No:** 24SP-059-CS
 

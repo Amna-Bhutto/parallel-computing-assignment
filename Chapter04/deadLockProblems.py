@@ -1,5 +1,5 @@
 # =========================================================
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # File: deadLockProblems.py (Chapter 04 - MPI)
 #
 # Original: rank 1 and rank 5 exchanged messages. Rank 1

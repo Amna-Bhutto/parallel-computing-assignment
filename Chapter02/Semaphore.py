@@ -1,4 +1,4 @@
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # Original: a producer made a random item number and a
 #           consumer waited for it using a semaphore.
 # Modified: Foodpanda example. The kitchen (producer) cooks

@@ -1,4 +1,4 @@
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # Original: 3 runners (Huey, Dewey, Louie) ran a race and
 #           waited at a barrier (finish line).
 # Modified: Daraz example. A customer ordered 4 items in one

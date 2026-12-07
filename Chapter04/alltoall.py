@@ -1,5 +1,5 @@
 # =========================================================
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # File: alltoall.py (Chapter 04 - MPI)
 #
 # Original: every process created a numpy array and Alltoall()

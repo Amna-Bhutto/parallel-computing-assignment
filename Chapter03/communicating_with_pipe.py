@@ -1,5 +1,5 @@
 # =========================================================
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # File: communicating_with_pipe.py (Chapter 03 - Multiprocessing)
 #
 # Original: process 1 sent the numbers 0 to 9 through a pipe,

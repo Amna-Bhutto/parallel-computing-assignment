@@ -1,8 +1,8 @@
-# Parallel Computing Assignment - Chapter 04 (MPI)
+# Parallel and Distributed Computing Assignment - Chapter 04 (MPI)
 
 ## Student Details
 
-- **Course:** Parallel Computing
+- **Course:** Parallel and Distributed Computing
 - **Name:** Amna Maryam Bhutto
 - **Roll No:** 24SP-059-CS
 
@@ -95,4 +95,4 @@ processes, `scatter.py` needs exactly 4 (the list has 4 items), and
 
 ---
 
-*Author: Amna Maryam Bhutto | Roll No. 24SP-059-CS | Course: Parallel And Distributed Computing*
+*Author: Amna Maryam Bhutto | Roll No. 24SP-059-CS | Course: Parallel and Distributed Computing*

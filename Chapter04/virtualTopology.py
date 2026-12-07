@@ -1,5 +1,5 @@
 # =========================================================
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # File: virtualTopology.py (Chapter 04 - MPI)
 #
 # Original: the processes were arranged in a grid and each

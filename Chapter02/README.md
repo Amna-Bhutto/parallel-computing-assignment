@@ -1,8 +1,8 @@
-# Parallel Computing Assignment - Chapter 02 
+# Parallel and Distributed Computing Assignment - Chapter 02 
 
 ## Student Details
 
-- **Course:** Parallel Computing
+- **Course:** Parallel and Distributed Computing
 - **Name:** Amna Maryam Bhutto
 - **Roll No:** 24SP-059-CS
 
@@ -80,4 +80,4 @@ python Chapter02\Thread_definition.py
 
 ---
 
-*Author: Amna Maryam Bhutto | Roll No. 24SP-059-CS | Course: Parallel Computing*
+*Author: Amna Maryam Bhutto | Roll No. 24SP-059-CS | Course: Parallel and Distributed Computing*

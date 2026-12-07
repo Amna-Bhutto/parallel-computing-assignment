@@ -1,5 +1,5 @@
 # =========================================================
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # File: myFunc.py (Chapter 03 - Multiprocessing)
 #
 # Original: a function printed a process number and then

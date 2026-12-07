@@ -1,5 +1,5 @@
 # =========================================================
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # File: broadcast.py (Chapter 04 - MPI)
 #
 # Original: rank 0 held the number 100 and shared it with

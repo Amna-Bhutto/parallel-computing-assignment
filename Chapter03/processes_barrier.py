@@ -1,5 +1,5 @@
 # =========================================================
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # File: processes_barrier.py (Chapter 03 - Multiprocessing)
 #
 # Original: 2 processes used a Barrier to wait for each other

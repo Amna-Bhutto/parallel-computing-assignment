@@ -1,5 +1,5 @@
 # =========================================================
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # File: killing_processes.py (Chapter 03 - Multiprocessing)
 #
 # Original: a process counted from 0 to 9, but the main

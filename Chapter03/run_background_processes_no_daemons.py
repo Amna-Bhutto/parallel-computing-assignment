@@ -1,5 +1,5 @@
 # =========================================================
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # File: run_background_processes_no_daemons.py (Chapter 03 - Multiprocessing)
 #
 # Original: a background process and a normal process ran with

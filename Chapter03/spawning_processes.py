@@ -1,5 +1,5 @@
 # =========================================================
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # File: spawning_processes.py (Chapter 03 - Multiprocessing)
 #
 # Original: 6 processes, each joined right after start(),

@@ -1,5 +1,5 @@
 # =========================================================
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # File: scatter.py (Chapter 04 - MPI)
 #
 # Original: rank 0 held a list of 10 numbers and scatter()

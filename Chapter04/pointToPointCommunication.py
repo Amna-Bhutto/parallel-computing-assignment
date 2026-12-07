@@ -1,5 +1,5 @@
 # =========================================================
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # File: pointToPointCommunication.py (Chapter 04 - MPI)
 #
 # Original: rank 0 sent a number to rank 4, and rank 1 sent

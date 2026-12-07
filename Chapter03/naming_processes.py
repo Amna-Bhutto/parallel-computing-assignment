@@ -1,5 +1,5 @@
 # =========================================================
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # File: naming_processes.py (Chapter 03 - Multiprocessing)
 #
 # Original: 2 processes ran myFunc(). One had a custom

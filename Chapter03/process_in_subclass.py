@@ -1,5 +1,5 @@
 # =========================================================
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # File: process_in_subclass.py (Chapter 03 - Multiprocessing)
 #
 # Original: a class MyProcess inherited from Process and

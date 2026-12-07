@@ -1,4 +1,4 @@
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # Original: a producer added items to a list and used an
 #           event to tell a consumer to pop them.
 # Modified: Daraz Flash Sale example. 4 customers wait on the

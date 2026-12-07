@@ -1,5 +1,5 @@
 # =========================================================
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # File: communicating_with_queue.py (Chapter 03 - Multiprocessing)
 #
 # Original: a producer process put 10 random numbers in a

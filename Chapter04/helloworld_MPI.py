@@ -1,5 +1,5 @@
 # =========================================================
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # File: helloworld_MPI.py (Chapter 04 - MPI)
 #
 # Original: every process printed "hello world" with its rank.

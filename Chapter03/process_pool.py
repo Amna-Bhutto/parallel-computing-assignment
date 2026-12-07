@@ -1,5 +1,5 @@
 # =========================================================
-# Course: Parallel Computing
+# Course: Parallel and Distributed Computing
 # File: process_pool.py (Chapter 03 - Multiprocessing)
 #
 # Original: a pool of 4 processes calculated the square of
